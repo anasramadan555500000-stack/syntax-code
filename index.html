@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syntax Code Academy | أكاديمية برمجة أونلاين</title>
+<meta name="description" content="أكاديمية برمجة أونلاين: دبلومات C++ و Front-End و Back-End و Databases و Embedded Systems و Web with AI، لايف مع مهندسين ومشاريع حقيقية.">
+<meta name="theme-color" content="#0A1B4D">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">انتقل للمحتوى</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Syntax Code Academy">
+    <img src="assets/logo-emblem.jpg" alt="" width="64" height="38" class="brand-mark">
+    <span class="brand-text"><b>SYNTAX</b> <span>Code</span></span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="main">
+    <a href="#path" data-i18n="nav_path">المسار</a>
+    <a href="#diplomas" data-i18n="nav_diplomas">الدبلومات</a>
+    <a href="#team" data-i18n="nav_team">الفريق</a>
+    <a href="#freelance" data-i18n="nav_freelance">فريلانس</a>
+    <a href="#contact" data-i18n="nav_contact">احجز</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="lang" id="langBtn" type="button">English</button>
+    <a class="btn btn-amber btn-sm" id="navBook" href="#contact" data-i18n="nav_book">احجز مكانك</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <svg class="traces" viewBox="0 0 600 600" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <g fill="none" stroke="#1D6FE0" stroke-opacity=".28" stroke-width="2">
+      <path d="M0 410 H90 L130 370 H260"/><path d="M0 450 H70 L110 410 H220"/><path d="M0 490 H120 L150 460 H200"/>
+      <path d="M600 140 H500 L470 170 H380"/><path d="M600 100 H520 L490 130 H430"/>
+    </g>
+    <g fill="#fff" stroke="#1D6FE0" stroke-opacity=".5" stroke-width="2">
+      <circle cx="260" cy="370" r="6"/><circle cx="220" cy="410" r="6"/><circle cx="200" cy="460" r="6"/>
+      <circle cx="380" cy="170" r="6"/><circle cx="430" cy="130" r="6"/>
+    </g>
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 data-i18n="hero_title">من أول سطر كود لحد أول شغلانة</h1>
+      <p class="lead" data-i18n="hero_sub">دبلومات برمجة لايف مع مهندسين متدربين.</p>
+      <div class="cta-row">
+        <a class="btn btn-amber" id="heroBook" href="#contact" data-i18n="hero_cta1">احجز مكانك على واتساب</a>
+        <a class="btn btn-ghost" href="#diplomas" data-i18n="hero_cta2">شوف الدبلومات</a>
+      </div>
+    </div>
+    <div class="term" id="term" dir="ltr" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><span>syntax.cpp</span></div>
+      <pre class="term-code" id="termCode"></pre>
+      <div class="term-out" id="termOut">
+        <div class="cmd">$ g++ syntax.cpp -o academy &amp;&amp; ./academy</div>
+        <div class="ok" data-k="term_out1"><b>✔</b> <span></span></div>
+        <div class="ok" data-k="term_out2"><b>✔</b> <span></span></div>
+        <div class="ok" data-k="term_out3"><b>✔</b> <span></span></div>
+        <div class="slogan">Build • Innovate • Transform</div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><h3 data-i18n="f1_t"></h3><p data-i18n="f1_d"></p></div>
+    <div><h3 data-i18n="f2_t"></h3><p data-i18n="f2_d"></p></div>
+    <div><h3 data-i18n="f3_t"></h3><p data-i18n="f3_d"></p></div>
+    <div><h3 data-i18n="f4_t"></h3><p data-i18n="f4_d"></p></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- PATH -->
+<section class="section" id="path">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="path_title"></h2>
+      <p data-i18n="path_text"></p>
+    </div>
+    <div class="path" id="pathDiagram">
+      <div class="path-node path-a">
+        <div class="glyph">C++</div>
+        <h3 data-i18n="path_a_t"></h3>
+        <p data-i18n="path_a_d"></p>
+      </div>
+      <div class="path-rail" aria-hidden="true"><span class="path-line"></span><em data-i18n="path_req"></em></div>
+      <div class="path-node path-b">
+        <div class="chips" id="pathChips"></div>
+        <h3 data-i18n="path_b_t"></h3>
+        <p data-i18n="path_b_d"></p>
+      </div>
+      <div class="path-rail" aria-hidden="true"><span class="path-line"></span></div>
+      <div class="path-node path-c">
+        <div class="glyph amber">GitHub</div>
+        <h3 data-i18n="path_c_t"></h3>
+        <p data-i18n="path_c_d"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIPLOMAS -->
+<section class="section dark" id="diplomas">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="dip_title"></h2>
+      <p data-i18n="dip_sub"></p>
+    </div>
+    <div class="explorer">
+      <div class="tabs" role="tablist" id="tabs" aria-orientation="vertical"></div>
+      <div class="panel" id="panel" role="tabpanel" tabindex="0"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="team_title"></h2>
+      <p data-i18n="team_sub"></p>
+    </div>
+    <div id="teamGroups"></div>
+  </div>
+</section>
+
+<!-- FREELANCE -->
+<section class="free" id="freelance">
+  <div class="wrap free-grid">
+    <div>
+      <h2 data-i18n="free_title"></h2>
+      <p data-i18n="free_text"></p>
+    </div>
+    <a class="btn btn-amber" id="freeBtn" href="#" target="_blank" rel="noopener" data-i18n="free_cta"></a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap contact-grid">
+    <div class="head left">
+      <h2 data-i18n="con_title"></h2>
+      <p data-i18n="con_sub"></p>
+      <ul class="socials">
+        <li><a id="waLink" href="#" target="_blank" rel="noopener">WhatsApp <span dir="ltr" id="waNum"></span></a></li>
+        <li><a id="igLink" href="#" target="_blank" rel="noopener">Instagram <span dir="ltr">@syntaxcodeacademy</span></a></li>
+        <li><a id="fbLink" href="#" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+    <form class="form" id="bookForm" novalidate>
+      <label for="fName" data-i18n="f_name"></label>
+      <input id="fName" name="name" type="text" autocomplete="given-name" data-i18n-ph="f_name_ph">
+      <p class="err" id="fErr" role="alert" hidden data-i18n="f_err"></p>
+      <label for="fTrack" data-i18n="f_track"></label>
+      <select id="fTrack" name="track"></select>
+      <label for="fMsg" data-i18n="f_msg"></label>
+      <textarea id="fMsg" name="msg" rows="3" data-i18n-ph="f_msg_ph"></textarea>
+      <button class="btn btn-amber" type="submit" data-i18n="btn_send"></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="assets/logo-emblem.jpg" alt="" width="90" height="54">
+      <p dir="ltr" data-i18n="foot_tag">Build • Innovate • Transform</p>
+    </div>
+    <div class="foot-links">
+      <a id="waLink2" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="igLink2" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="fbLink2" href="#" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="rights"><span dir="ltr">© 2026 Syntax Code Academy</span> &nbsp;|&nbsp; <span data-i18n="foot_rights"></span></p>
+  </div>
+</footer>
+
+<dialog class="cv" id="cv" aria-labelledby="cvName">
+  <div class="cv-inner" id="cvInner"></div>
+</dialog>
+
+<noscript><p style="padding:2rem;text-align:center">Please enable JavaScript to view this site.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
